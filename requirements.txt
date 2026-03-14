@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+openai
+numba
+numpy
+pydantic
+python-dotenv
+google-generativeai
